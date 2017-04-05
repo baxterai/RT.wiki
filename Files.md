@@ -40,23 +40,8 @@ Project files do not include source (which should be downloaded separately and e
 
 Documentation
 ---------
-Source documentation has been automatically generated using OpenCS (Code Structure Viewer), and is also available in HTML/SVG form (http://openann.sourceforge.net/documentation)
 
 * [RTSoftwareDocumentation-27July2015aDRAFT.pdf](https://sourceforge.net/projects/openann/files/documentation/RTSoftwareDocumentation-27July2015aDRAFT.pdf) - RT Software Documentation DRAFT (27 July 2015)
-* [OpenRTsourceAutoDocumentationBasicList-03October2016-html.zip](https://sourceforge.net/projects/openann/files/documentation/OpenRTsourceAutoDocumentationBasicList-03October2016-html.zip) - OpenRT documentation - Basic Function Content (03 October 2016)
-* [OpenRTsourceAutoDocumentationDetailedList-03October2016-html.zip](https://sourceforge.net/projects/openann/files/documentation/OpenRTsourceAutoDocumentationDetailedList-03October2016-html.zip) - OpenRT documentation - Detailed Function Content (03 October 2016)
-* [OpenRTsourceAutoDocumentationBasicClassList-03October2016-html.zip](https://sourceforge.net/projects/openann/files/documentation/OpenRTsourceAutoDocumentationBasicClassList-03October2016-html.zip) - OpenRT documentation - Basic Class Content (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/openann/files/documentation/README.txt) - Copyright information
-
-
-Code Structure
----------
-
-* [OpenRT-03October2016-codeStructure.svg.zip](https://sourceforge.net/projects/openann/files/codeStructure/OpenRT-03October2016-codeStructure.svg.zip) - OpenRT Code Structure (03 October 2016)
-* [OpenRT-03October2016-codeStructure.pdf](https://sourceforge.net/projects/openann/files/codeStructure/OpenRT-03October2016-codeStructure.pdf) - OpenRT Code Structure (03 October 2016)
-* [OpenRT-03October2016-codeStructure-withFunctions.svg.zip](https://sourceforge.net/projects/openann/files/codeStructure/OpenRT-03October2016-codeStructure-withFunctions.svg.zip) - OpenRT Code Structure - with Functions (03 October 2016)
-* [OpenRT-03October2016-codeStructure-withFunctions.pdf](https://sourceforge.net/projects/openann/files/codeStructure/OpenRT-03October2016-codeStructure-withFunctions.pdf) - OpenRT Code Structure - with Functions (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/openann/files/codeStructure/README.txt) - Copyright information
 
 
 Examples
