@@ -15,7 +15,7 @@ The OpenRT "examples" archive contains prominent examples of OpenRT usage (along
 
 e.g. 
 
-./OpenRT.exe -ildr 3Dscene.ldr -iotal 3Dscene.tal -oppm 3Dscene.ppm
+	./OpenRT.exe -ildr 3Dscene.ldr -iotal 3Dscene.tal -oppm 3Dscene.ppm
 
 
 
