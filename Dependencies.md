@@ -7,13 +7,13 @@ The source for OpenRT is written in ISO C++, some of which may require ISO/IEC 1
 OpenRT Compilation
 =================================
 
-Compile RT.exe
+Compile OpenRT.exe
 
 	(Linux Only)
 	open SHAREDglobalDefs.h,
 		ensure #define LINUX is added
 		ensure only #define COMPILE_RT is uncommented
-	copy makefile.RT makefile
+	copy makefile.OpenRT makefile
 	./clear.bat (rm *.o)
 	make
 
