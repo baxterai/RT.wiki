@@ -53,9 +53,9 @@ OpenRT Formal Usage
 	-lightz [float]   : position of light point source z (def: 20)
 	-lightcol [string]: light point source colour (def: white)
 
-	-workingfolder [string] : working directory name for input files (def: same as exe)
+	-inputfolder [string] : working directory name for input files (def: same as exe)
 	-exefolder [string]     : exe directory name for executables; OpenRT.exe (def: same as exe)
-	-tempfolder [string]    : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string]    : temp directory name for temporary and output files (def: same as exe)
 
 	-version          : print version
 
