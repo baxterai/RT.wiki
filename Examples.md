@@ -1,11 +1,11 @@
-OpenRT Usage Instructions
+Usage Instructions
 =================================
 
 * Install all necessary [[Dependencies]] for OpenRT
 * Download the OpenRT source and compile your own executable
 * Execute the program based upon the command line requirements
 
-OpenRT Usage Example(s)
+Usage Example(s)
 =================================
 
 The OpenRT "examples" archive contains prominent examples of OpenRT usage (along with respective input files);
@@ -18,7 +18,7 @@ e.g.
 
 
 
-OpenRT Formal Usage 
+Formal Usage 
 =================================
 
 	Usage:  OpenRT.exe [options]
